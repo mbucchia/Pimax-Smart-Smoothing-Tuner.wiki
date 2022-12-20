@@ -1,0 +1,42 @@
+Welcome to the Pimax-Smart-Smoothing-Tuner wiki!
+
+This program provides means to tune the Smart Smoothing algorithm of Pitool or the Pimax Client for SteamVR applications.
+
+In particular, this software allows the user to:
+- Disable 1/3 rate (eg: force staying in 1/2 or disable smart smoothing when 1/2 is not possible);
+- Push back on transitions to 1/3 rate (eg: stay longer in 1/2 before falling back to 1/3);
+- Reduce spurious transitions in and out of 1/2 rate (eg: filter out frame time spikes).
+
+DISCLAIMER: This software is not produced or endorsed by Pimax.
+
+DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
+
+# Installing
+
+**Latest download: [None](https://github.com/mbucchia/Pimax-Smart-Smoothing-Tuner/releases/download/0.0.0/Pimax-Smart-Smoothing-Tuner.zip)**
+
+1) Download the `Pimax-Smart-Smoothing-Tuner.zip` file.
+2) Make sure SteamVR is not running.
+3) Locate the `vrserver.exe` file in your Steam installation folder, typically `%ProgramFiles(x86)%\Steam\steamapps\common\SteamVR\bin\win64` (you can copy/paste this whole string as-is in your explorer).
+4) Extract the `libpvrclient64.dll` from the archive downloaded in step 1) into the folder identified in step 4).
+
+To confirm that the tuner is properly installed, you may run SteamVR and inspect the log file `%LocalAppData%\Pimax-Tuner.log`.
+
+# Removal
+
+1) Make sure SteamVR is not running.
+2) Delete the `libpvrclient64.dll` file that you copied into the SteamVR folder during installation.
+
+# Configuration
+
+ /!\ UNDER CONSTRUCTION /!\
+
+# Join the discussions
+
+Join the [OpenXR Toolkit's #pimax-technical](https://discord.gg/cTZ3pjuXpk) channel on Discord.
+
+# Contributors
+
+Special thanks to the following individuals for their contributions:
+
+- DJSlane

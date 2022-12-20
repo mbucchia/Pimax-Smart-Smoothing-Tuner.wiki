@@ -1,4 +1,4 @@
-Welcome to the Pimax-Smart-Smoothing-Tuner wiki!
+# Welcome to the Pimax-Smart-Smoothing-Tuner wiki!
 
 This program provides means to tune the Smart Smoothing algorithm of Pitool or the Pimax Client for SteamVR applications.
 

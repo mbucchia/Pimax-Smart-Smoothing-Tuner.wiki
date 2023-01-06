@@ -35,7 +35,7 @@ There are one or more `.reg` files in the ZIP file downloaded above (see [Instal
 
 | File name | Description |
 | --- | --- |
-| `Skip-1div3-Rate.reg` | Disable 1/3 rate (eg: force staying in 1/2 or disable smart smoothing when 1/2 is not possible) |
+| `Skip-1div3-Rate.reg` | Disable 1/3 rate (disable smart smoothing when 1/2 is not possible) |
 
 ## Custom settings (expert)
 

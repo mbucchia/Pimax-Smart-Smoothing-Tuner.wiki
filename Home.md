@@ -17,7 +17,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 1) Download the `Pimax-Smart-Smoothing-Tuner.zip` file.
 2) Make sure SteamVR is not running.
-3) Locate the `vrserver.exe` file in your Steam installation folder, typically `%ProgramFiles(x86)%\Steam\steamapps\common\SteamVR\bin\win64` (you can copy/paste this whole string as-is in your explorer).
+3) Locate the `vrserver.exe` file in your Steam installation folder, typically under `%ProgramFiles(x86)%\Steam\steamapps\common\SteamVR\bin\win64` (you can copy/paste this whole string as-is in your explorer).
 4) Extract the `libpvrclient64.dll` from the archive downloaded in step 1) into the folder identified in step 4). Do not be surprised if you are not overwriting an existing file: the goal is to _add_ our file to this folder, not replacing an existing file.
 
 To confirm that the tuner is properly installed, you may run SteamVR and inspect the log file `%LocalAppData%\Pimax-Tuner.log`.

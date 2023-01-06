@@ -13,7 +13,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 # Installing
 
-**Latest download: [None](https://github.com/mbucchia/Pimax-Smart-Smoothing-Tuner/releases/download/0.0.0/Pimax-Smart-Smoothing-Tuner.zip)**
+**Latest download: [2023-01-06](https://nightly.link/mbucchia/Pimax-Smart-Smoothing-Tuner/actions/artifacts/501114780.zip)**
 
 1) Download the `Pimax-Smart-Smoothing-Tuner.zip` file.
 2) Make sure SteamVR is not running.
@@ -29,7 +29,19 @@ To confirm that the tuner is properly installed, you may run SteamVR and inspect
 
 # Configuration
 
- /!\ UNDER CONSTRUCTION /!\
+## Using presets (easy)
+
+There are one or more `.reg` files in the ZIP file downloaded above (see [Installing](#installing)). Double-clicking the registry file will load all the settings for a specific preset. The available presets are:
+
+| File name | Description |
+| --- | --- |
+| `Skip-1div3-Rate.reg` | Disable 1/3 rate (eg: force staying in 1/2 or disable smart smoothing when 1/2 is not possible) |
+
+## Custom settings (expert)
+
+NOTE: This is for advanced users only. You have been warned.
+
+See [Custom settings (experts)](custom-setting-experts).
 
 # Join the discussions
 

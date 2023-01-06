@@ -41,7 +41,7 @@ There are one or more `.reg` files in the ZIP file downloaded above (see [Instal
 
 NOTE: This is for advanced users only. You have been warned.
 
-See [Custom settings (experts)](custom-setting-(experts)).
+See [Custom settings (experts)](Custom-setting-(experts)).
 
 # Join the discussions
 

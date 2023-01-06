@@ -49,7 +49,7 @@ See [Custom settings (experts)](Custom-settings-(experts)).
 
 It should do the job for any application going through SteamVR, whether it is using OpenVR or OpenXR for SteamVR.
 
-It will not apply to Oculus mode and PimaxXR applications (they do not go through SteamVR).
+It will not apply to Oculus mode and when using PimaxXR (they do not go through SteamVR).
 
 # Join the discussions
 

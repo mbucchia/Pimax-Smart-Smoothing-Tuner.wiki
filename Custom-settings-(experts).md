@@ -31,7 +31,7 @@ The processing of the frame times is applied in the following order:
 
 Any missing setting will skip the entire processing stage (for example, if `frame_time_keepout_lower_us` is not specified, stage 3 will be skipped).
 
-In order to understand the frame times and how the processing is being applied, it may be useful to log the frame times and the outcome of the processing. You may create a registry key `frame_time_log_to_csv` and set its value to 1 to begin recording frame times at any time. The recordings are stored in the `%LocalAppData%` folder, with the name `pvr_stats_YYYYmmdd_HHMMSS.csv`, with the date/time corresponding to when the recording started.
+In order to understand the frame times and how the processing is being applied, it may be useful to log the frame times and the outcome of the processing. You may create a registry key `frame_time_log_to_csv` and set its value to 1 to begin recording frame times at any time. Setting the value back to 0 (or deleting it) will stop recording. The recordings are stored in the `%LocalAppData%` folder, with the name `pvr_stats_YYYYmmdd_HHMMSS.csv`, with the date/time corresponding to when the recording started.
 
 The following values are recorded:
 

@@ -13,19 +13,22 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 # Installing
 
-**Latest download: [2023-01-06](https://nightly.link/mbucchia/Pimax-Smart-Smoothing-Tuner/actions/artifacts/501114780.zip)**
+**Latest download: [For Pimax Client 1.13](https://github.com/mbucchia/Pimax-Smart-Smoothing-Tuner/releases/download/1.13/Pimax-Smart-Smoothing-Tuner.zip)**
 
 1) Download the `Pimax-Smart-Smoothing-Tuner.zip` file.
-2) Make sure SteamVR is not running.
-3) Locate the `vrserver.exe` file in your Steam installation folder, typically under `%ProgramFiles(x86)%\Steam\steamapps\common\SteamVR\bin\win64` (you can copy/paste this whole string as-is in your explorer).
-4) Extract the `libpvrclient64.dll` from the archive downloaded in step 1) into the folder identified in step 4). Do not be surprised if you are not overwriting an existing file: the goal is to _add_ our file to this folder, not replacing an existing file.
+2) Make sure Pimax Client and SteamVR are not running.
+3) Locate the `libpvrclient64.dll` file under `C:\Windows\System32` and rename it `reallibpvrclient64.dll`.
+4) Extract the `libpvrclient64.dll` from the archive downloaded in step 1) into `C:\Windows\System32`.
 
 To confirm that the tuner is properly installed, you may run SteamVR and inspect the log file `%LocalAppData%\Pimax-Tuner.log`.
 
 # Removal
 
-1) Make sure SteamVR is not running.
-2) Delete the `libpvrclient64.dll` file that you copied into the SteamVR folder during installation.
+1) Make sure Pimax Client and SteamVR are not running.
+2) Delete the `libpvrclient64.dll` file that you copied into the `C:\Windows\System32` folder during installation.
+3) Locate the `reallibpvrclient64.dll` file under `C:\Windows\System32` and rename it `libpvrclient64.dll`.
+
+Alternatively, you can re-install Pimax Client to clean everything up.
 
 # Configuration
 
